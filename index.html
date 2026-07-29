@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elumalai B | Data Analyst Portfolio</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Official Data Analyst Portfolio of Elumalai B. Specializing in Python, SQL, Power BI, Data Analytics, and Machine Learning. View projects, certifications, and contact information.">
+  <meta name="keywords"
+    content="Elumalai B, Data Analyst, Portfolio, Data Science, Python, SQL, Power BI, Excel, Business Intelligence, Machine Learning">
+  <meta name="author" content="Elumalai B">
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Custom Glowing Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-follower"></div>
+
+  <!-- Ambient Dynamic Mouse Spotlight & Particles Canvas -->
+  <div class="mouse-spotlight"></div>
+  <div class="cyber-grid"></div>
+  <div class="radial-blur-spot spot-1"></div>
+  <div class="radial-blur-spot spot-2"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span> ELUMALAI<span class="gradient-text">.B</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#contact" class="nav-btn">Hire Me</a></li>
+      </ul>
+
+      <button class="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content" data-aos="fade-right">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span> Available for Data Analyst Roles
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <br><span class="gradient-text">ELUMALAI B</span>
+        </h1>
+
+        <div class="hero-typing-container">
+          <span id="typed"></span>
+        </div>
+
+        <p class="hero-bio">
+          Aspiring Data Analyst with expertise in <strong>Python, SQL, Excel, and Power BI</strong>. Passionate about
+          collecting, cleaning, analyzing, and transforming complex datasets into actionable business intelligence and
+          KPI-driven visualizations.
+        </p>
+
+        <div class="hero-actions">
+          <a href="assets/resume_preview.jpg" download="Elumalai_B_Resume.jpg" class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline">
+            <i class="fas fa-chart-line"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-glow">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.linkedin.com/in/elumalai-b-mm7465302a5" target="_blank" class="social-link"
+            title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://github.com/elumalaib946" target="_blank" class="social-link" title="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="mailto:elumalaib946@gmail.com" class="social-link" title="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="tel:+919159067243" class="social-link" title="Phone">
+            <i class="fas fa-phone-alt"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper" data-aos="fade-left">
+        <div class="photo-frame-outer">
+          <div class="photo-frame-inner">
+            <img src="assets/profile.jpg" alt="Elumalai B - Data Analyst" class="hero-photo">
+          </div>
+        </div>
+
+        <!-- Floating High-Tech Badges -->
+        <div class="floating-badge badge-1">
+          <div class="badge-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="badge-text">
+            <strong>B.Tech AI & DS</strong>
+            <span>Annapoorana Engg</span>
+          </div>
+        </div>
+
+        <div class="floating-badge badge-2">
+          <div class="badge-icon"><i class="fas fa-chart-pie"></i></div>
+          <div class="badge-text">
+            <strong>Power BI & SQL</strong>
+            <span>Data Analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME SECTION -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// DISCOVER MY JOURNEY</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass-card about-card-large" data-aos="fade-right">
+          <h3 class="about-intro-title">Professional Summary</h3>
+          <p class="about-p">
+            I am an <strong>Aspiring Data Analyst</strong> with a solid academic foundation in Artificial Intelligence
+            and Data Science. I specialize in collecting, cleaning, analyzing, and interpreting data to uncover
+            meaningful insights that support data-driven business decisions.
+          </p>
+
+          <div class="objective-box">
+            <h4><i class="fas fa-bullseye"></i> Career Objective</h4>
+            <p style="font-size: 0.95rem; color: var(--text-secondary);">
+              Eager to contribute to organizational success by transforming complex data into actionable business
+              intelligence and KPI-driven dashboards while continuously mastering cutting-edge data science
+              methodologies.
+            </p>
+          </div>
+
+          <h4 style="margin-bottom: 1rem; color: var(--text-primary);"><i class="fas fa-star"
+              style="color:var(--accent-cyan);"></i> Core Strengths</h4>
+          <div class="strengths-grid">
+            <div class="strength-item">
+              <i class="fas fa-brain strength-icon"></i>
+              <span>Analytical Thinking</span>
+            </div>
+            <div class="strength-item">
+              <i class="fas fa-lightbulb strength-icon"></i>
+              <span>Problem Solving</span>
+            </div>
+            <div class="strength-item">
+              <i class="fas fa-tachometer-alt strength-icon"></i>
+              <span>Dashboard Dev</span>
+            </div>
+            <div class="strength-item">
+              <i class="fas fa-filter strength-icon"></i>
+              <span>Data Preprocessing</span>
+            </div>
+            <div class="strength-item">
+              <i class="fas fa-chart-bar strength-icon"></i>
+              <span>Statistical Analysis</span>
+            </div>
+            <div class="strength-item">
+              <i class="fas fa-users strength-icon"></i>
+              <span>Team Collaboration</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card about-card-large" data-aos="fade-left">
+          <h3 class="about-intro-title" style="margin-bottom: 1.5rem;"><i class="fas fa-graduation-cap"
+              style="color:var(--accent-cyan);"></i> Education & Experience</h3>
+
+          <div class="education-timeline">
+            <div class="edu-item">
+              <div class="edu-year">2023 - 2027 (Expected)</div>
+              <div class="edu-degree">Bachelor in Technology - AI & Data Science</div>
+              <div class="edu-school">Annapoorana Engineering College</div>
+              <p style="font-size: 0.85rem; color: var(--accent-cyan); margin-top: 0.2rem;">CGPA: 7.8 | Specialized in
+                Data Analytics & Machine Learning</p>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-year">2022 - 2023</div>
+              <div class="edu-degree">Higher Secondary Schooling</div>
+              <div class="edu-school">VDS Jain HSS, Thiruvannamalai</div>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.2rem;">Completed with 60% marks</p>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-year">Jun 2025 - Jul 2025</div>
+              <div class="edu-degree">Human Resources Intern</div>
+              <div class="edu-school">iMerge Business Solutions Pvt. Ltd., Chennai</div>
+              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.3rem;">
+                Supported recruitment, candidate screening, onboarding HR documentation, and employee engagement
+                initiatives.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// TECHNICAL EXPERTISE</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill Item 1 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fab fa-python"></i></div>
+              <span class="skill-name">Python</span>
+            </div>
+            <span class="skill-percent">92%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="92%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 2 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-database"></i></div>
+              <span class="skill-name">SQL & MySQL</span>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="88%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 3 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+              <span class="skill-name">Power BI</span>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="90%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 4 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="250">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+              <span class="skill-name">Microsoft Excel</span>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="85%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 5 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-table"></i></div>
+              <span class="skill-name">Pandas</span>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="88%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 6 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="350">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-calculator"></i></div>
+              <span class="skill-name">NumPy</span>
+            </div>
+            <span class="skill-percent">82%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="82%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 7 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-robot"></i></div>
+              <span class="skill-name">Machine Learning</span>
+            </div>
+            <span class="skill-percent">78%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="78%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 8 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="450">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-square-root-variable"></i></div>
+              <span class="skill-name">Statistics & Analysis</span>
+            </div>
+            <span class="skill-percent">84%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="84%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 9 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="500">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+              <span class="skill-name">Data Visualization</span>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="90%"></div>
+          </div>
+        </div>
+
+        <!-- Skill Item 10 -->
+        <div class="glass-card skill-card" data-aos="zoom-in" data-aos-delay="550">
+          <div class="skill-header">
+            <div class="skill-info">
+              <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+              <span class="skill-name">Git & GitHub</span>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" data-percent="85%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// FEATURED WORK</span>
+        <h2 class="section-title">Data <span class="gradient-text">Projects</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img-wrapper">
+            <img src="assets/project_retail.jpg" alt="AI-Powered Retail Sales Analytics Dashboard" class="project-img">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">Excel</span>
+            </div>
+            <h3 class="project-title">AI-Powered Retail Sales Analytics Dashboard</h3>
+            <p class="project-desc">
+              Designed an interactive dashboard to monitor sales, profit, customer segments, and regional performance.
+              Performed data cleaning, EDA, seasonal demand forecasting, and generated actionable business insights to
+              optimize inventory planning.
+            </p>
+            <div class="project-buttons">
+              <a href="https://github.com/elumalaib946" target="_blank" class="btn btn-outline project-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <button class="btn btn-primary project-btn open-project-modal"
+                data-title="AI-Powered Retail Sales Analytics Dashboard"
+                data-desc="Designed an interactive dashboard to monitor sales, profit, customer segments, and regional performance. Performed data cleaning, transformation, and exploratory data analysis (EDA) on large retail datasets. Identified revenue trends, seasonal demand, and high-performing products using KPI-driven visualizations. Generated actionable business insights to improve inventory planning and sales strategies."
+                data-img="assets/project_retail.jpg" data-tools="Python, SQL, Power BI, Excel, Time-Series Forecasting">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img-wrapper">
+            <img src="assets/project_customer.jpg" alt="Customer Analytics Dashboard" class="project-img">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <span class="tag">RFM Analysis</span>
+            </div>
+            <h3 class="project-title">Customer Analytics & Churn Dashboard</h3>
+            <p class="project-desc">
+              Comprehensive customer behavior analysis, churn risk modeling, customer lifetime value (CLV) evaluation,
+              and interactive cohort retention matrix for targeted customer marketing strategies.
+            </p>
+            <div class="project-buttons">
+              <a href="https://github.com/elumalaib946" target="_blank" class="btn btn-outline project-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <button class="btn btn-primary project-btn open-project-modal"
+                data-title="Customer Analytics & Churn Dashboard"
+                data-desc="Analyzed multi-channel customer transactions to build RFM (Recency, Frequency, Monetary) segmentation models. Designed interactive Power BI report views to identify churn risk factors and segment high-value customer cohorts."
+                data-img="assets/project_customer.jpg" data-tools="Python, SQL, Power BI, RFM Segmentation, Pandas">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-img-wrapper">
+            <img src="assets/project_powerbi.jpg" alt="Power BI Sales Dashboard" class="project-img">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Power BI</span>
+              <span class="tag">DAX</span>
+              <span class="tag">Power Query</span>
+              <span class="tag">Financial BI</span>
+            </div>
+            <h3 class="project-title">Executive Power BI Sales Dashboard</h3>
+            <p class="project-desc">
+              Dynamic financial sales performance dashboard featuring custom DAX measures, dynamic year-over-year
+              metrics, regional breakdown slicers, and executive KPI summaries.
+            </p>
+            <div class="project-buttons">
+              <a href="https://github.com/elumalaib946" target="_blank" class="btn btn-outline project-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <button class="btn btn-primary project-btn open-project-modal"
+                data-title="Executive Power BI Sales Dashboard"
+                data-desc="Built scalable Power BI data models with complex star-schemas, Power Query M ETL transformations, dynamic DAX measures (YTD, YoY Growth, Rolling Averages), and executive-level visual storytelling."
+                data-img="assets/project_powerbi.jpg" data-tools="Power BI, DAX, Power Query, Financial Data Analytics">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Card 4 -->
+        <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="project-img-wrapper">
+            <img src="assets/project_eda.jpg" alt="Exploratory Data Analysis (EDA)" class="project-img">
+            <div class="project-overlay"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Seaborn</span>
+            </div>
+            <h3 class="project-title">Exploratory Data Analysis (EDA)</h3>
+            <p class="project-desc">
+              Deep dive statistical exploratory analysis uncovering correlation heatmaps, feature distribution curves,
+              outlier detection, and predictive data preprocessing pipeline implementations.
+            </p>
+            <div class="project-buttons">
+              <a href="https://github.com/elumalaib946" target="_blank" class="btn btn-outline project-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <button class="btn btn-primary project-btn open-project-modal"
+                data-title="Exploratory Data Analysis (EDA)"
+                data-desc="Performed end-to-end data cleaning, handling missing values, correlation matrix analysis, distribution hypothesis testing, and interactive Matplotlib/Seaborn data visualizations."
+                data-img="assets/project_eda.jpg"
+                data-tools="Python, Jupyter Notebook, Pandas, NumPy, Seaborn, Matplotlib">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS TIMELINE -->
+  <section id="certifications" class="certifications">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// CREDENTIALS & ROADMAP</span>
+        <h2 class="section-title">Certifications & <span class="gradient-text">Milestones</span></h2>
+      </div>
+
+      <div class="timeline">
+        <!-- Item 1 -->
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="cert-issuer"><i class="fas fa-certificate"></i> IBM Certified</div>
+            <h3 class="cert-title">IBM C Programming</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">
+              Demonstrated proficiency in algorithmic problem solving, memory management, data structures, and
+              foundational software logic.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="cert-issuer"><i class="fas fa-certificate"></i> Udemy Certified</div>
+            <h3 class="cert-title">Python for Data Science</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">
+              Mastered data manipulation with Pandas, numerical computing with NumPy, statistical plotting, and
+              automated analytical workflows.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card">
+            <div class="cert-issuer"><i class="fas fa-certificate"></i> L&T Certified</div>
+            <h3 class="cert-title">Linux with Git & Version Control</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">
+              Hands-on training in Linux shell scripting, command line utilities, version control workflows, branching,
+              and GitHub collaboration.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-dot"></div>
+          <div class="glass-card timeline-card" style="border-color: rgba(0, 240, 255, 0.4);">
+            <div class="cert-issuer"><i class="fas fa-spinner fa-spin"></i> Roadmap / In Progress</div>
+            <h3 class="cert-title">Data Analytics Professional Certification</h3>
+            <p style="color:var(--text-secondary); font-size:0.9rem;">
+              Advanced training in business intelligence, SQL query optimization, Tableau visualizations, and
+              statistical modeling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME SECTION -->
+  <section id="resume" class="resume-section">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// CURRICULUM VITAE</span>
+        <h2 class="section-title">My <span class="gradient-text">Resume</span></h2>
+      </div>
+
+      <div class="glass-card" style="padding: 2.5rem;" data-aos="fade-up">
+        <div class="resume-container">
+          <div class="resume-preview-card" id="view-resume-modal">
+            <img src="assets/resume_preview.jpg" alt="Elumalai B Resume Preview" class="resume-preview-img">
+            <div class="resume-overlay">
+              <i class="fas fa-search-plus" style="font-size: 2.5rem; color: var(--accent-cyan);"></i>
+              <span style="font-weight: 600;">Click to Enlarge Resume</span>
+            </div>
+          </div>
+
+          <div class="resume-details">
+            <h3 style="font-size: 1.8rem;">Elumalai B - Resume Highlights</h3>
+            <p style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7;">
+              Detailed document containing academic track record in Artificial Intelligence & Data Science, technical
+              project accomplishments, HR internship experience, and certified competencies.
+            </p>
+
+            <div class="resume-highlight-box">
+              <h4><i class="fas fa-check-circle"></i> Key Strengths Included</h4>
+              <ul
+                style="color: var(--text-secondary); padding-left: 1.2rem; font-size: 0.95rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem;">
+                <li>Python & Pandas</li>
+                <li>SQL & MySQL</li>
+                <li>Power BI Dashboards</li>
+                <li>Advanced Excel</li>
+                <li>Statistical Analysis</li>
+                <li>Git Version Control</li>
+              </ul>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+              <a href="assets/resume_preview.jpg" download="Elumalai_B_Resume.jpg" class="btn btn-primary">
+                <i class="fas fa-file-download"></i> Download Resume
+              </a>
+              <button class="btn btn-outline" id="view-resume-modal-2"
+                onclick="document.getElementById('view-resume-modal').click()">
+                <i class="fas fa-eye"></i> Fullscreen Preview
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS COUNTER SECTION -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="glass-card stat-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-number" data-target="10">0+</div>
+          <div class="stat-label">Skills Mastered</div>
+        </div>
+
+        <div class="glass-card stat-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-number" data-target="4">0+</div>
+          <div class="stat-label">Data Projects</div>
+        </div>
+
+        <div class="glass-card stat-card" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-number" data-target="3">0+</div>
+          <div class="stat-label">Certifications</div>
+        </div>
+
+        <div class="glass-card stat-card" data-aos="zoom-in" data-aos-delay="400">
+          <div class="stat-number" data-target="8">0+</div>
+          <div class="stat-label">Tech Tools</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title-container" data-aos="fade-up">
+        <span class="section-subtitle">// GET IN TOUCH</span>
+        <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-cards" data-aos="fade-right">
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-text">
+              <label>Email Address</label>
+              <a href="mailto:elumalaib946@gmail.com">elumalaib946@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-text">
+              <label>Phone Number</label>
+              <a href="tel:+919159067243">+91 9159067243</a>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-text">
+              <label>Location</label>
+              <p>Thiruvannamalai , Tamil Nadu, India</p>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div class="contact-text">
+              <label>LinkedIn Profile</label>
+              <a href="https://www.linkedin.com/in/elumalai-b-7465302a5?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                target="_blank">https://www.linkedin.com/in/elumalai-b-7465302a5</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card contact-form" data-aos="fade-left">
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="name">Your Name</label>
+              <input type="text" id="name" class="form-input" placeholder="e.g. John Doe" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Your Email</label>
+              <input type="email" id="email" class="form-input" placeholder="e.g. john@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="subject">Subject</label>
+              <input type="text" id="subject" class="form-input" placeholder="e.g. Data Analyst Role Inquiry" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">Your Message</label>
+              <textarea id="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>ELUMALAI<span class="gradient-text">.B</span></h3>
+          <p>Aspiring Data Analyst | Python | SQL | Power BI</p>
+        </div>
+
+        <a href="#home" class="back-to-top" title="Back to Top">
+          <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elumalai B. All Rights Reserved. Built with passion & futuristic dark UI design.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast">
+    <i class="fas fa-check-circle" style="color:var(--accent-cyan); font-size:1.4rem;"></i>
+    <span id="toast-message">Message sent successfully!</span>
+  </div>
+
+  <!-- Preview Lightbox Modal -->
+  <div id="preview-modal" class="modal">
+    <div class="glass-card modal-content">
+      <button class="modal-close" id="modal-close"><i class="fas fa-times"></i></button>
+      <div id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <!-- External JS Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
